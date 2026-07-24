@@ -265,26 +265,7 @@ numpy>=1.26
 
 ---
 
-## 10. 测试
-
-Assignment 3 的自动化测试检查：
-
-- Electric 对 Water/Flying 的双类型倍率为 `2 × 2 = 4`；
-- 每只 Pokémon 得到两个 Move；
-- Move 类型必须是 Normal 或 Pokémon 自身类型；
-- 小规模实验生成正确数量的记录；
-- Pickle 和四张结果图全部保存。
-
-运行测试：
-
-```bash
-conda run -n PyPro python -m unittest \
-  tests.test_assignments.Assignment3Tests -v
-```
-
----
-
-## 11. Assignment 3 的范围
+## 10. Assignment 3 的范围
 
 - Pokémon Level 固定为 1；
 - Random Battle Mode 不使用 PP、物品、换人或逃跑；

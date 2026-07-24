@@ -302,26 +302,7 @@ pandas>=2.1
 
 ---
 
-## 11. 测试
-
-Assignment 4 的自动化测试检查：
-
-- `active_stats()` 的 HP 和 Attack 公式；
-- 玩家和敌人的 Level 都在 1 到 20；
-- 小规模实验生成正确数量的 Battle 数据；
-- Turn DataFrame 不为空；
-- 五个 CSV 和两张图全部保存。
-
-运行测试：
-
-```bash
-conda run -n PyPro python -m unittest \
-  tests.test_assignments.Assignment4Tests -v
-```
-
----
-
-## 12. Assignment 4 的范围
+## 11. Assignment 4 的范围
 
 - 玩家仍然只从三只 Starter 中随机选择；
 - 双方仍然只使用随机 Move；

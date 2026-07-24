@@ -231,28 +231,7 @@ python assignment_2.py
 
 ---
 
-## 9. 测试
-
-[`tests/test_assignments.py`](../tests/test_assignments.py) 中的 Assignment 2 测试覆盖：
-
-- Potion 恢复 20 HP，并消耗一个物品；
-- Poké Ball 捕获成功后保留对手当前 HP 和 PP；
-- Pokémon Store 把两种物品补到 10 个；
-- Pokémon Center 恢复 HP 和 PP；
-- 逃跑概率的 60% 边界；
-- 换 Pokémon 和敌方随机攻击；
-- `main()` 创建角色后立即启动 Story。
-
-运行测试：
-
-```bash
-conda run -n PyPro python -m unittest \
-  tests.test_assignments.Assignment2Tests -v
-```
-
----
-
-## 10. Assignment 2 没有包含的功能
+## 9. Assignment 2 没有包含的功能
 
 - 从 JSON 文件加载完整 Pokémon 数据；
 - Type effectiveness；

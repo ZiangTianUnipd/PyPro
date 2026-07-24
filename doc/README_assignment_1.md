@@ -268,7 +268,7 @@ Assignment 1 中所有 Pokémon 都是 Level 1，因此当前等级不会变化�
 
 主程序只在直接运行 `assignment_1.py` 时启动。如果其他文件只是导入其中的两个类，
 程序不会突然询问名字或开始战斗。这符合第一份讲义介绍的 Python 主程序最佳实践，
-也方便自动化测试只调用需要测试的类和方法。
+也方便其他程序单独导入和使用其中的类。
 
 ---
 
@@ -306,28 +306,7 @@ Choose move: 1
 
 ---
 
-## 7. 测试
-
-项目中的 [`tests/test_assignments.py`](../tests/test_assignments.py) 对 Assignment 1
-检查了以下关键行为：
-
-- 命中后 PP 减少，且对手 HP 下降；
-- 未命中时仍然减少 PP，但对手 HP 不变；
-- Trainer 最多只能携带 6 只 Pokémon。
-
-这些测试验证的是最容易出错的状态变化。代码中还直接检查了每只 Pokémon
-最多 4 个 Move 且不能重名。
-
-运行 Assignment 1 测试：
-
-```bash
-conda run -n PyPro python -m unittest \
-  tests.test_assignments.Assignment1Tests -v
-```
-
----
-
-## 8. Assignment 1 没有包含的功能
+## 7. Assignment 1 没有包含的功能
 
 下面这些功能没有出现在 Assignment 1 中，不应在本次汇报里误说成已经实现：
 

@@ -308,26 +308,7 @@ scikit-learn>=1.4
 
 ---
 
-## 11. 测试
-
-Assignment 5 的自动化测试使用较小规模的数据检查：
-
-- 生成的数据行数是否正确；
-- ROC-AUC 是否至少优于随机水平；
-- 推荐结果是否为 `choose_pokemon` 或 `run_away`；
-- CSV、Joblib 模型和验证图是否保存；
-- 保存后的模型能否重新加载并调用 `predict_proba()`。
-
-运行测试：
-
-```bash
-conda run -n PyPro python -m unittest \
-  tests.test_assignments.Assignment5Tests -v
-```
-
----
-
-## 12. Assignment 5 的范围
+## 11. Assignment 5 的范围
 
 课件还给出了几项可选扩展，当前代码没有实现：
 
