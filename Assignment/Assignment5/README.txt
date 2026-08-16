@@ -1,6 +1,7 @@
 Project Name: Pokemon Simulator Assignment 5
 
 Name: Ziang Tian
+Affiliation: Department of Information Engineering (DEI), Università degli Studi di Padova
 Group Number: 9
 Group Members: Ziang Tian, Zandong Tian, Xing Li
 
@@ -50,4 +51,3 @@ How to Run:
 
 4. The generated dataset, trained model, and validation figure will be saved
    in outputs/assignment_5.
-

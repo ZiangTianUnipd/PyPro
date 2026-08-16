@@ -1,6 +1,7 @@
 Project Name: Pokemon Simulator Assignment 2
 
 Name: Ziang Tian
+Affiliation: Department of Information Engineering (DEI), Università degli Studi di Padova
 Group Number: 9
 Group Members: Ziang Tian, Zandong Tian, Xing Li
 
