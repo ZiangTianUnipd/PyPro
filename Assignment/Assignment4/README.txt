@@ -48,6 +48,3 @@ How to Run:
 4. The generated CSV files and PNG figures will be saved in
    outputs/assignment_4.
 
-Note:
-The full program simulates 150,000 battles and records every turn, so it may
-take some time and use additional disk space.

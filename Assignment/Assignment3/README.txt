@@ -47,5 +47,3 @@ How to Run:
 4. The generated Pickle file and PNG figures will be saved in
    outputs/assignment_3.
 
-Note:
-The full program simulates 225,000 battles, so it may take some time to finish.

@@ -51,6 +51,3 @@ How to Run:
 4. The generated dataset, trained model, and validation figure will be saved
    in outputs/assignment_5.
 
-Note:
-The full program generates and processes 500,000 battle samples, so it may
-take significant time and disk space to finish.
